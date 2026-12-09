@@ -1,5 +1,21 @@
 # svelte
 
+## 5.61.0
+
+### Minor Changes
+
+- feat: read latest values in teardown functions with `$state.eager(...)` ([#19500](https://github.com/sveltejs/svelte/pull/19500))
+
+### Patch Changes
+
+- fix: defer scheduling effects in pending batches until they are processed ([#19572](https://github.com/sveltejs/svelte/pull/19572))
+
+- fix: prevent an effect teardown from running twice when it destroys its own root ([#19577](https://github.com/sveltejs/svelte/pull/19577))
+
+- fix: scope keyframe names followed by `!important` with no space in between ([#19582](https://github.com/sveltejs/svelte/pull/19582))
+
+- perf: allocate batch callback maps only when needed ([#19603](https://github.com/sveltejs/svelte/pull/19603))
+
 ## 5.60.2
 
 ### Patch Changes
